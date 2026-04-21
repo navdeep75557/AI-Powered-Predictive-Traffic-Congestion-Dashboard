@@ -1,0 +1,44 @@
+[
+  {
+    "roadId": "road-1",
+    "roadName": "MG Road & Residency Junction",
+    "vehicleCount": 124,
+    "averageSpeed": 19.4,
+    "capacity": 140,
+    "baselineSpeed": 38,
+    "timestamp": "2026-04-20T08:15:00.000Z",
+    "location": [
+      { "lat": 12.9757, "lng": 77.6055 },
+      { "lat": 12.9742, "lng": 77.6118 },
+      { "lat": 12.9716, "lng": 77.6176 }
+    ]
+  },
+  {
+    "roadId": "road-3",
+    "roadName": "Silk Board Interchange",
+    "vehicleCount": 231,
+    "averageSpeed": 11.2,
+    "capacity": 260,
+    "baselineSpeed": 30,
+    "timestamp": "2026-04-20T08:15:00.000Z",
+    "location": [
+      { "lat": 12.9172, "lng": 77.6228 },
+      { "lat": 12.9163, "lng": 77.6286 },
+      { "lat": 12.9148, "lng": 77.6344 }
+    ]
+  },
+  {
+    "roadId": "road-6",
+    "roadName": "Airport Expressway Toll Approach",
+    "vehicleCount": 146,
+    "averageSpeed": 42.6,
+    "capacity": 240,
+    "baselineSpeed": 58,
+    "timestamp": "2026-04-20T08:15:00.000Z",
+    "location": [
+      { "lat": 13.1504, "lng": 77.6372 },
+      { "lat": 13.1567, "lng": 77.6421 },
+      { "lat": 13.1628, "lng": 77.6464 }
+    ]
+  }
+]
